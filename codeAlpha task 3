@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Project Management Tool</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Project Management Tool</h1>
+
+<div class="board">
+<div class="column">
+<h2>To Do</h2>
+<div class="task">Design Homepage</div>
+</div>
+
+<div class="column">
+<h2>In Progress</h2>
+<div class="task">Login System</div>
+</div>
+
+<div class="column">
+<h2>Done</h2>
+<div class="task">Project Setup</div>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>body{
+font-family:Arial;
+background:#f5f5f5;
+margin:20px;
+}
+
+.board{
+display:flex;
+gap:20px;
+}
+
+.column{
+background:white;
+padding:15px;
+width:300px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+
+.task{
+background:#3498db;
+color:white;
+padding:10px;
+margin:10px 0;
+border-radius:5px;
+cursor:pointer;
+}document.querySelectorAll(".task").forEach(task=>{
+task.addEventListener("click",()=>{
+alert("Task Selected");
+});
+});
